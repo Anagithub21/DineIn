@@ -1,0 +1,12 @@
+.nav-items {
+    display: flex; 
+    list-style-type: none;
+    li {
+        padding: 10px;
+        margin: 10px;
+        a {
+            text-decoration: none;
+            color: black;
+        }
+    }
+}
